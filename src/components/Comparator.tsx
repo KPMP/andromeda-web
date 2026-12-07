@@ -1,12 +1,14 @@
 import { UncontrolledComparative } from "@vitessce/comparative";
 
-const datasetUrl = import.meta.env.VITE_DATASET_URL;
+const SNDataUrl = import.meta.env.VITE_SN_DATASET_URL;
+const SCDataUrl = import.meta.env.VITE_SC_DATASET_URL;
 
 export const ComparatorTool = () => {
     return (
         <div>
             <UncontrolledComparative
-                datasetUrl={datasetUrl}
+                singleNucleusDatasetUrl={SNDataUrl}
+                singleCellDatasetUrl={SCDataUrl}
             />
         </div>
     )
